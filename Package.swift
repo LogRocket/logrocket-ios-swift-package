@@ -15,8 +15,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "LogRocket",
-            url: "https://storage.googleapis.com/logrocket-ios/3.19.4/LogRocket.xcframework.zip",
-            checksum: "961de075cdf85f7baca7ed6e4a58d68b8e7f20165ff27980b79afe1f122f7cc3"
+            url: "https://storage.googleapis.com/logrocket-ios/3.19.5/LogRocket.xcframework.zip",
+            checksum: "9ee451a8378c3d72c971bb96aedf1c25569854d4a1c220ea8d05114490d55fdb"
         ),
     ]
 )
